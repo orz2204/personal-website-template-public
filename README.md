@@ -79,18 +79,6 @@ npm run deploy
 
 The Worker backend requires Cloudflare Workers and D1; GitHub Pages alone cannot host the API.
 
-## Push to GitHub
-
-Create an empty repository on GitHub, then run these commands from this folder:
-
-```powershell
-git init -b main
-git add .
-git commit -m "Initial public release"
-git remote add origin https://github.com/<your-account>/<your-repository>.git
-git push -u origin main
-```
-
 ## Dependencies and media
 
 Installable dependencies are declared in `package.json` and locked in `package-lock.json`; their authors retain their respective licenses. This project does not include third-party audio or video files.
