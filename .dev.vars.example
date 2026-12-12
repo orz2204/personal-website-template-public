@@ -1,0 +1,3 @@
+ADMIN_PIN_HASH=replace-with-hmac-sha256-hex
+PIN_SALT=replace-with-random-secret-key
+SESSION_TTL_SECONDS=28800

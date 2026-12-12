@@ -1,0 +1,4 @@
+CREATE TABLE IF NOT EXISTS file_contents (
+  file_id TEXT PRIMARY KEY REFERENCES files(id) ON DELETE CASCADE,
+  content BLOB NOT NULL
+);
